@@ -5,11 +5,6 @@ I build backend services and data-processing applications, and contribute fixes 
 
 My work focuses on data ingestion, document processing, API reliability, and reproducible ML workflows.
 
-## Selected projects
-
-- **[Multi-Agent Data Extractor](https://github.com/Samearth17/Multi-agent-Data-extractor)** - Document and tabular-data ingestion with FastAPI and natural-language querying. Recent work adds input validation, recoverable replacements, and regression tests for failed uploads.
-- **[CodeSense](https://github.com/Samearth17/Codesense)** - An experiment in classifying human-written and AI-generated code. Includes feature provenance, duplicate checks, and evaluation tooling that makes dataset limitations explicit.
-
 ## Open-source contributions
 
 These are projects I contribute to. The links show my authored, merged pull requests rather than ownership of the upstream projects.
